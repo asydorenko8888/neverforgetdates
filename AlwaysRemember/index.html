@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NeverForgetDates — subscription gifting</title>
+    <meta name="description" content="NeverForgetDates helps you never miss important dates with thoughtful, automated gift delivery." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <div class="brand" aria-label="NeverForgetDates">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__name">NeverForgetDates</span>
+          <span class="brand__city">neverforgetdates.com</span>
+        </div>
+        <nav class="topbar__nav" aria-label="Primary">
+          <a href="#how" data-i18n="nav.how">How it works</a>
+          <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+        <div class="topbar__right">
+          <div class="lang" role="group" aria-label="Language">
+            <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button class="lang__btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
+            <button class="lang__btn" type="button" data-lang="uk" aria-pressed="false">UA</button>
+          </div>
+          <a class="btn btn--primary btn--sm" href="#checkout" data-i18n="cta.lock4">Lock my 4 dates</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="pill" data-i18n="hero.pill">Subscription gifting • 4 deliveries / year • Chicago</p>
+            <h1 id="hero-title" data-i18n="hero.headline">Never forget an important date again.</h1>
+            <p class="hero__sub" data-i18n="hero.subheadline">
+              We automatically deliver cake &amp; flowers 4 times a year — so you always look like the thoughtful one.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary btn--lg" href="#checkout" data-i18n="cta.lock4">Lock my 4 dates</a>
+              <p class="micro" data-i18n="hero.micro">Takes less than 2 minutes</p>
+              <p class="hero__b2blink">
+                <a href="#b2b" class="link-b2b" data-i18n="hero.b2blink">Buying for a team? → Business plans</a>
+              </p>
+            </div>
+            <p class="trust" data-i18n="hero.trust">No stress. No last-minute panic. No awkward apologies.</p>
+            <p class="hook" data-i18n="hero.hook">You don’t need to “remember better.” You need a system.</p>
+          </div>
+
+          <div class="hero__visual" aria-label="Emotional moments">
+            <figure class="shot shot--hero">
+              <img
+                class="shot__img"
+                src="https://images.unsplash.com/photo-1538867596473-4cfe7c15778e?auto=format&fit=crop&w=2000&q=85"
+                alt="A couple walking in Chicago under an umbrella"
+                loading="eager"
+                data-carousel="hero"
+              />
+              <figcaption class="shot__tag shot__tag--light" data-i18n="hero.shot1" data-carousel-caption="hero">
+                when even bad weather does not worsen your mood
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--problem" aria-label="Problem">
+        <div class="wrap">
+          <h2 class="h2" data-i18n="problem.title">It always starts the same way.</h2>
+          <div class="problem">
+            <p data-i18n="problem.l1">You forgot her birthday.</p>
+            <p data-i18n="problem.l2">You missed your anniversary.</p>
+            <p data-i18n="problem.l3">You bought something last-minute… and it showed.</p>
+            <div class="problem__divider" aria-hidden="true"></div>
+            <p class="muted" data-i18n="problem.m1">It’s not that you don’t care.</p>
+            <p class="muted" data-i18n="problem.m2">You just have too much going on.</p>
+            <p class="muted" data-i18n="problem.m3">And somehow… these moments still matter the most.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="Emotional strip">
+        <div class="strip__media" role="img" aria-label="Snowy Chicago night street"></div>
+        <div class="wrap strip__inner">
+          <p class="strip__eyebrow" data-i18n="strip.eyebrow">Chicago nights are busy. Your dates still count.</p>
+          <p class="strip__line" data-i18n="strip.line">
+            You don’t need more willpower. You need one setup — then you’re covered.
+          </p>
+          <a class="btn btn--primary" href="#checkout" data-i18n="cta.lock4">Lock my 4 dates</a>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Solution">
+        <div class="wrap">
+          <div class="two">
+            <div>
+              <h2 class="h2" data-i18n="solution.title">We handle it for you.</h2>
+              <p class="lead" data-i18n="solution.p1">You choose 4 important dates. Add delivery details. We take care of the rest.</p>
+              <p class="lead" data-i18n="solution.p2">You never forget. You always show up right.</p>
+              <p class="lead" data-i18n="solution.p3"><strong>Relief</strong> feels like this: calm week, confident you, happy her.</p>
+            </div>
+            <div class="card card--soft">
+              <h3 class="h3" data-i18n="solution.cardTitle">Less mental load. More “wow.”</h3>
+              <ul class="checks">
+                <li data-i18n="solution.c1">Set it once</li>
+                <li data-i18n="solution.c2">We deliver 4 times a year</li>
+                <li data-i18n="solution.c3">You look thoughtful every time (even on the busy weeks)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section section--how" aria-label="How it works">
+        <div class="wrap">
+          <h2 class="h2" data-i18n="how.title">How it works</h2>
+          <div class="steps">
+            <div class="step">
+              <div class="icon" aria-hidden="true">1</div>
+              <h3 class="h3" data-i18n="how.s1">Pick your 4 dates</h3>
+            </div>
+            <div class="step">
+              <div class="icon" aria-hidden="true">2</div>
+              <h3 class="h3" data-i18n="how.s2">Enter delivery addresses</h3>
+            </div>
+            <div class="step">
+              <div class="icon" aria-hidden="true">3</div>
+              <h3 class="h3" data-i18n="how.s3">Relax — we deliver everything on time</h3>
+            </div>
+          </div>
+
+          <div class="included">
+            <h3 class="h3" data-i18n="incl.title">Every delivery includes:</h3>
+            <ul>
+              <li><strong data-i18n="incl.i1">Fresh flowers</strong></li>
+              <li><strong data-i18n="incl.i2">High-quality cake</strong></li>
+              <li><strong data-i18n="incl.i3">Personalized message</strong></li>
+            </ul>
+            <p class="muted" data-i18n="incl.note">Delivered right when it matters.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section section--pricing" aria-label="Pricing">
+        <div class="wrap">
+          <div class="pricing__head">
+            <h2 class="h2" data-i18n="pricing.title">Pricing</h2>
+            <p class="lead" data-i18n="pricing.value">Less than $1.10/day to never forget what matters most.</p>
+          </div>
+
+          <div class="plans">
+            <article class="plan">
+              <header class="plan__head">
+                <h3 class="plan__title">
+                  <span class="plan__tier" data-i18n="pricing.basic.tier">Basic</span>
+                  <span class="plan__price" data-i18n="pricing.basic.price">$399/year</span>
+                </h3>
+              </header>
+              <ul class="bullets">
+                <li data-i18n="pricing.basic.b1">4 standard deliveries</li>
+                <li data-i18n="pricing.basic.b2">Cake + flowers</li>
+                <li data-i18n="pricing.basic.b3">Fixed schedule</li>
+              </ul>
+              <a class="btn btn--ghost btn--block" href="#checkout" data-i18n="pricing.basic.cta">Get started</a>
+            </article>
+
+            <article class="plan plan--popular" aria-label="Premium most popular">
+              <div class="ribbon" data-i18n="pricing.popular">MOST POPULAR</div>
+              <header class="plan__head">
+                <h3 class="plan__title">
+                  <span class="plan__tier" data-i18n="pricing.premium.tier">Premium</span>
+                  <span class="plan__price" data-i18n="pricing.premium.price">$599/year</span>
+                </h3>
+              </header>
+              <ul class="bullets">
+                <li data-i18n="pricing.premium.b1">Better cakes &amp; bouquets</li>
+                <li data-i18n="pricing.premium.b2">Personalized message</li>
+                <li data-i18n="pricing.premium.b3">Delivery confirmation</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#checkout" data-i18n="pricing.premium.cta">Lock my dates</a>
+            </article>
+
+            <article class="plan">
+              <header class="plan__head">
+                <h3 class="plan__title">
+                  <span class="plan__tier" data-i18n="pricing.vip.tier">VIP</span>
+                  <span class="plan__price" data-i18n="pricing.vip.price">$799/year</span>
+                </h3>
+              </header>
+              <ul class="bullets">
+                <li data-i18n="pricing.vip.b1">Premium designs</li>
+                <li data-i18n="pricing.vip.b2">Last-minute changes</li>
+                <li data-i18n="pricing.vip.b3">Surprise upgrades</li>
+                <li data-i18n="pricing.vip.b4">Pay in 2 equal installments within 2 months</li>
+                <li data-i18n="pricing.vip.b5">Delivery within ±10 minutes of the agreed time</li>
+              </ul>
+              <a class="btn btn--ghost btn--block" href="#checkout" data-i18n="pricing.vip.cta">Go VIP</a>
+            </article>
+          </div>
+
+          <div class="scenarios" aria-label="Real life scenarios">
+            <h3 class="h3" data-i18n="scenarios.title">Real life scenarios</h3>
+            <div class="chips">
+              <span class="chip" data-i18n="scenarios.c1">Anniversary? Covered.</span>
+              <span class="chip" data-i18n="scenarios.c2">Birthday? Done.</span>
+              <span class="chip" data-i18n="scenarios.c3">Valentine’s Day? Handled.</span>
+            </div>
+            <p class="lead" data-i18n="scenarios.p">You just show up and take the credit. (We won’t tell.)</p>
+          </div>
+
+          <div class="proof" aria-label="Social proof">
+            <h3 class="h3" data-i18n="proof.title">Social proof</h3>
+            <div class="quotes">
+              <figure class="quote"><blockquote data-i18n="proof.q1">“Saved my anniversary. Seriously.”</blockquote></figure>
+              <figure class="quote"><blockquote data-i18n="proof.q2">“She thought I planned everything.”</blockquote></figure>
+              <figure class="quote"><blockquote data-i18n="proof.q3">“Best money I’ve spent in a long time.”</blockquote></figure>
+            </div>
+          </div>
+
+          <div class="urgency" aria-label="Urgency">
+            <h3 class="h3" data-i18n="urgency.h">We only accept a limited number of clients per city.</h3>
+            <p class="lead" data-i18n="urgency.p">Once we’re full — we’re full.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="b2b" class="section section--b2b" aria-labelledby="b2b-title">
+        <div class="wrap b2b">
+          <p class="b2b__label" data-i18n="b2b.label">For Businesses</p>
+          <h2 id="b2b-title" class="h2 b2b__title" data-i18n="b2b.headline">Never miss an important date with your team or clients</h2>
+          <p class="lead b2b__sub" data-i18n="b2b.sub">
+            We automatically deliver thoughtful gifts — so you don’t have to manage it manually.
+          </p>
+          <p class="b2b__trust">
+            <span class="b2b__trust-item" data-i18n="b2b.trust1">Chicago-based</span>
+            <span class="b2b__trust-sep" aria-hidden="true"></span>
+            <span class="b2b__trust-item" data-i18n="b2b.trust2">Confidential lists</span>
+            <span class="b2b__trust-sep" aria-hidden="true"></span>
+            <span class="b2b__trust-item" data-i18n="b2b.trust3">Invoice-ready</span>
+          </p>
+
+          <div class="b2b__grid">
+            <div class="b2b__main">
+              <ul class="b2b__benefits">
+                <li class="b2b__benefit">
+                  <span class="b2b__ico" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </span>
+                  <span data-i18n="b2b.b1">Employee birthdays — handled</span>
+                </li>
+                <li class="b2b__benefit">
+                  <span class="b2b__ico" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  </span>
+                  <span data-i18n="b2b.b2">Client appreciation — done</span>
+                </li>
+                <li class="b2b__benefit">
+                  <span class="b2b__ico" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                  </span>
+                  <span data-i18n="b2b.b3">Holidays — covered</span>
+                </li>
+              </ul>
+              <p class="b2b__support" data-i18n="b2b.support">No spreadsheets. No reminders. No stress.</p>
+
+              <h3 class="h3 b2b__h3" data-i18n="b2b.howTitle">How it works</h3>
+              <ol class="b2b__steps">
+                <li data-i18n="b2b.w1">Send us your list (employees or clients)</li>
+                <li data-i18n="b2b.w2">We organize important dates</li>
+                <li data-i18n="b2b.w3">We deliver gifts automatically</li>
+              </ol>
+
+              <h3 class="h3 b2b__h3" data-i18n="b2b.inclTitle">What’s included</h3>
+              <ul class="b2b__incl">
+                <li data-i18n="b2b.i1">Flowers</li>
+                <li data-i18n="b2b.i2">Cake or gift box</li>
+                <li data-i18n="b2b.i3">Personalized message</li>
+              </ul>
+              <p class="muted b2b__pro" data-i18n="b2b.pro">Always on time. Always professional.</p>
+
+              <div class="b2b__pricing-note">
+                <p class="b2b__pricing-lead" data-i18n="b2b.priceLead">Custom pricing based on team size</p>
+                <ul class="b2b__examples">
+                  <li data-i18n="b2b.ex1">10 people → from $900</li>
+                  <li data-i18n="b2b.ex2">25 people → from $2,000</li>
+                </ul>
+                <p class="b2b__price-foot" data-i18n="b2b.priceFoot">Invoicing available · dedicated onboarding</p>
+              </div>
+
+              <a class="btn btn--ghost b2b__jump" href="#b2b-form" data-i18n="b2b.ctaPrimary">Request a custom plan</a>
+            </div>
+
+            <div class="b2b__formwrap">
+              <div class="b2b__formcap">
+                <p class="b2b__formcap-title" data-i18n="b2b.formTitle">Private business quote</p>
+                <p class="b2b__formcap-sub" data-i18n="b2b.formSub">Same concierge quality as our personal plans.</p>
+              </div>
+              <form id="b2b-form" class="form form--b2b" novalidate>
+                <div class="form__row">
+                  <label class="label" for="b2b-company" data-i18n="b2b.f.company">Company name</label>
+                  <input id="b2b-company" name="company" class="input" autocomplete="organization" required data-i18n-ph="b2b.ph.company" placeholder="Company name" />
+                </div>
+                <div class="form__row">
+                  <label class="label" for="b2b-name" data-i18n="b2b.f.name">Your name</label>
+                  <input id="b2b-name" name="name" class="input" autocomplete="name" required data-i18n-ph="b2b.ph.name" placeholder="Your name" />
+                </div>
+                <div class="form__row">
+                  <label class="label" for="b2b-email" data-i18n="b2b.f.email">Email</label>
+                  <input id="b2b-email" name="email" class="input" type="email" autocomplete="email" required data-i18n-ph="b2b.ph.email" placeholder="Email" />
+                </div>
+                <div class="form__row">
+                  <label class="label" for="b2b-count" data-i18n="b2b.f.count">Number of people</label>
+                  <input id="b2b-count" name="count" class="input" type="number" min="1" inputmode="numeric" required data-i18n-ph="b2b.ph.count" placeholder="Number of people" />
+                </div>
+                <div class="form__row">
+                  <label class="label" for="b2b-msg" data-i18n="b2b.f.msg">Message</label>
+                  <textarea id="b2b-msg" name="message" class="input input--area" rows="3" autocomplete="off" data-i18n-ph="b2b.ph.msg" placeholder="Message"></textarea>
+                </div>
+                <button class="btn btn--primary btn--lg" type="submit" data-i18n="b2b.submit">Get my custom plan</button>
+                <p class="security" data-i18n="b2b.micro">We’ll reply within 24 hours</p>
+                <p class="b2b__privacy">
+                  <span class="b2b__privacy-ico" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </span>
+                  <span data-i18n="b2b.privacy">Your list is used only to plan deliveries — never sold or shared.</span>
+                </p>
+                <div id="b2b-form-error" class="alert alert--error" role="alert" hidden></div>
+                <div id="b2b-form-success" class="alert alert--success" role="status" hidden>
+                  <p data-i18n="b2b.success">Thanks — we’ll be in touch soon.</p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="checkout" class="section section--checkout" aria-label="Checkout">
+        <div class="wrap">
+          <div class="checkout__head">
+            <h2 class="h2" data-i18n="final.h1">Stop stressing about important dates.</h2>
+            <p class="lead" data-i18n="final.h2">Start showing up like you actually planned everything.</p>
+            <a class="btn btn--primary btn--lg" href="#checkout-form" data-i18n="final.cta">Lock my dates now</a>
+            <p class="micro micro--strong" data-i18n="final.micro">This is you buying back your peace of mind.</p>
+          </div>
+
+          <div class="checkout">
+            <form id="checkout-form" class="form" novalidate>
+              <div class="form__row">
+                <label class="label" for="forWho" data-i18n="form.for.label">Who is this for?</label>
+                <input id="forWho" name="forWho" class="input" autocomplete="name" data-i18n-ph="form.for.ph" placeholder="Her name (or someone important)" required />
+              </div>
+
+              <div class="grid2">
+                <div class="form__row">
+                  <label class="label" for="date1" data-i18n="form.date.label">Select important date</label>
+                  <input id="date1" name="date1" class="input" type="date" required />
+                </div>
+                <div class="form__row">
+                  <label class="label" for="addr1" data-i18n="form.addr.label">Delivery address</label>
+                  <input id="addr1" name="addr1" class="input" autocomplete="street-address" data-i18n-ph="form.addr.ph" placeholder="Delivery address" required />
+                </div>
+              </div>
+
+              <details class="more">
+                <summary data-i18n="form.more">Add the other 3 dates (recommended)</summary>
+                <div class="more__grid">
+                  <div class="grid2">
+                    <div class="form__row">
+                      <label class="label" for="date2" data-i18n="form.date.label">Select important date</label>
+                      <input id="date2" name="date2" class="input" type="date" />
+                    </div>
+                    <div class="form__row">
+                      <label class="label" for="addr2" data-i18n="form.addr.label">Delivery address</label>
+                      <input id="addr2" name="addr2" class="input" autocomplete="street-address" data-i18n-ph="form.addr.ph" placeholder="Delivery address" />
+                    </div>
+                  </div>
+                  <div class="grid2">
+                    <div class="form__row">
+                      <label class="label" for="date3" data-i18n="form.date.label">Select important date</label>
+                      <input id="date3" name="date3" class="input" type="date" />
+                    </div>
+                    <div class="form__row">
+                      <label class="label" for="addr3" data-i18n="form.addr.label">Delivery address</label>
+                      <input id="addr3" name="addr3" class="input" autocomplete="street-address" data-i18n-ph="form.addr.ph" placeholder="Delivery address" />
+                    </div>
+                  </div>
+                  <div class="grid2">
+                    <div class="form__row">
+                      <label class="label" for="date4" data-i18n="form.date.label">Select important date</label>
+                      <input id="date4" name="date4" class="input" type="date" />
+                    </div>
+                    <div class="form__row">
+                      <label class="label" for="addr4" data-i18n="form.addr.label">Delivery address</label>
+                      <input id="addr4" name="addr4" class="input" autocomplete="street-address" data-i18n-ph="form.addr.ph" placeholder="Delivery address" />
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <div class="form__row">
+                <label class="label" for="plan" data-i18n="form.plan">Plan</label>
+                <select id="plan" name="plan" class="input">
+                  <option value="basic">Basic — $399/year</option>
+                  <option value="premium" selected>Premium — $599/year (MOST POPULAR)</option>
+                  <option value="vip">VIP — $799/year</option>
+                </select>
+              </div>
+
+              <button class="btn btn--primary btn--lg" type="submit" data-i18n="form.submit">Confirm my dates</button>
+              <p class="security" data-i18n="form.sec">Secure payment. No hidden fees.</p>
+              <p class="agreement" data-i18n-html="form.agree">
+                By continuing, you agree to our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.
+              </p>
+
+              <div id="form-error" class="alert alert--error" role="alert" hidden></div>
+              <div id="form-success" class="alert alert--success" role="status" hidden>
+                <p class="success__title" data-i18n="success.t">You’re all set.</p>
+                <p data-i18n-html="success.p">No more forgotten dates.<br />No more last-minute stress.</p>
+                <p data-i18n="success.f">We’ll take it from here.</p>
+              </div>
+            </form>
+
+            <aside class="side">
+              <div class="side__card">
+                <h3 class="h3" data-i18n="faq.quick">Quick FAQ</h3>
+                <div class="faq">
+                  <details>
+                    <summary data-i18n="faq.q1">Can I change my dates?</summary>
+                    <p data-i18n="faq.a1">Yes, depending on your plan.</p>
+                  </details>
+                  <details>
+                    <summary data-i18n="faq.q2">What if I move?</summary>
+                    <p data-i18n="faq.a2">You can update the delivery address anytime.</p>
+                  </details>
+                  <details>
+                    <summary data-i18n="faq.q3">What if I forget to set everything up?</summary>
+                    <p data-i18n="faq.a3">We’ll remind you before each delivery.</p>
+                  </details>
+                </div>
+              </div>
+
+              <div class="side__card side__card--final">
+                <p class="lead" data-i18n-html="side.relief"><strong>Relief</strong> is the product.</p>
+                <p class="muted" data-i18n="side.note">Cake + flowers are just how it shows up.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section--faq" aria-label="FAQ">
+        <div class="wrap">
+          <h2 class="h2" data-i18n="faq.title">FAQ</h2>
+          <div class="faq faq--grid">
+            <details>
+              <summary data-i18n="faq.q1">Can I change my dates?</summary>
+              <p data-i18n="faq.a1">Yes, depending on your plan.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q2">What if I move?</summary>
+              <p data-i18n="faq.a2">You can update the delivery address anytime.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq.q3">What if I forget to set everything up?</summary>
+              <p data-i18n="faq.a3">We’ll remind you before each delivery.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <a href="#b2b-form" class="site-footer__link" data-i18n="footer.b2b">For companies &amp; teams → Request a custom plan</a>
+        <p class="site-footer__contact" data-i18n-html="footer.contact">Contact: <a href="mailto:nevfordat@gmail.com">nevfordat@gmail.com</a></p>
+        <nav class="site-footer__legal" aria-label="Legal">
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="terms.html" data-i18n="footer.terms">Terms of Service</a>
+          <a href="refund.html" data-i18n="footer.refund">Refund Policy</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div class="sticky">
+      <div class="wrap sticky__inner">
+        <div class="sticky__copy">
+          <strong data-i18n="sticky.h">Never forget an important date again.</strong>
+          <span data-i18n="sticky.p">No stress. No last-minute panic. Just “how did you plan this?”</span>
+        </div>
+        <a class="btn btn--primary" href="#checkout" data-i18n="cta.lock">Lock my dates</a>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
